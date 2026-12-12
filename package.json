@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-rutherford-scattering",
+  "version": "1.0.0",
+  "description": "The distance of closest approach of an alpha particle to a nucleus and what it says about the size of the nucleus - an Arabic physics study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "rutherford", "alpha scattering", "nucleus", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
